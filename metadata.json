@@ -1,0 +1,6 @@
+{
+  "name": "DIGITIVA",
+  "description": "DIGITIVA institutional agency website and integrated back-office management platform. BUILD YOUR FUTURE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
